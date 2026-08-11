@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Soha, My Calestia ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Kalam:wght@400;700&display=swap');
+:root{--brown:#4a2c20;--dark:#24140e;--beige:#ead8c0;--cream:#fff5e8;--pink:#d99599;--rose:#b86d73;--gold:#f5cf92}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--beige);color:var(--brown);font-family:Georgia,serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;background:radial-gradient(#6b4936 0.6px,transparent .7px);background-size:9px 9px;opacity:.1}
+#loader{position:fixed;inset:0;background:#2b1912;z-index:9999;display:flex;align-items:center;justify-content:center;color:#f7dfc8;transition:opacity 1s,visibility 1s}
+.loaderbox{text-align:center}.loaderbox .tiny{font:18px Kalam}.loaderheart{font-size:38px;animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.18)}}
+#intro{min-height:100vh;background:radial-gradient(circle at 50% 40%,#674331,#24140e 72%);color:#f8e3ce;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+#intro:after{content:"";position:absolute;inset:-20%;background:radial-gradient(circle,#ffe5a044 1px,transparent 2px);background-size:50px 50px;animation:drift 15s linear infinite}
+@keyframes drift{to{transform:translate(30px,45px)}}
+.introcontent{position:relative;z-index:2}.pre{font:21px Kalam;color:#edc6ac}.introtitle{font:clamp(58px,15vw,110px);font-family:"Cormorant Garamond",serif;letter-spacing:7px;margin:5px 0;color:#fff0df;text-shadow:0 0 30px #f2bd8c55}.introsub{font:25px Kalam;color:#e6a8a8}
+.openbtn{margin-top:35px;border:1px solid #dcae92;background:#f3dfc8;color:#4a2c20;border-radius:30px;padding:15px 25px;font:18px Kalam;cursor:pointer;transition:.3s;position:relative;z-index:3}.openbtn:hover{transform:translateY(-3px);box-shadow:0 8px 30px #0005}
+.leaf{position:fixed;top:-40px;z-index:80;pointer-events:none;animation:fall linear forwards;color:#9a6c49;font-size:22px}
+@keyframes fall{to{transform:translate(var(--x),110vh) rotate(520deg);opacity:.1}}
+#site{display:none}.nav{position:sticky;top:0;z-index:70;background:#3a2118ee;backdrop-filter:blur(8px);padding:10px;display:flex;justify-content:center;gap:5px;overflow:auto}.nav a{color:#f4dfcb;text-decoration:none;font:12px Kalam;white-space:nowrap;padding:8px 12px;border-radius:18px}.nav a:hover{background:#6a4430}
+.hero{min-height:650px;position:relative;display:flex;align-items:flex-end;overflow:hidden;background:#2b1811}.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.15) saturate(.75)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,#2b1811dd 90%)}
+.lights{position:absolute;top:10px;left:0;right:0;text-align:center;color:var(--gold);font-size:22px;letter-spacing:13px;text-shadow:0 0 15px #ffd36e;animation:flicker 2.7s infinite alternate;z-index:2}
+@keyframes flicker{50%{opacity:.55}100%{opacity:1}}
+.hero-card{z-index:3;margin:0 auto 55px;background:#f3e2cdeF;padding:25px 30px;width:min(460px,90%);text-align:center;box-shadow:0 20px 45px #170c0888;animation:rise 1.3s both}.hero-card h1{font:70px "Cormorant Garamond";margin:0;color:#2d1911;letter-spacing:3px}.hero-card .script{font:26px Kalam;color:var(--rose)}.tap{margin-top:15px;font:12px Kalam;color:#7e5743}
+@keyframes rise{from{opacity:0;transform:translateY(50px) rotate(-2deg)}to{opacity:1;transform:none}}
+.section{max-width:1050px;margin:auto;padding:75px 22px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.paper{background:var(--cream);padding:32px;box-shadow:0 8px 25px #5b392625;position:relative;transform:translateY(45px);opacity:0;transition:1s}.paper.show{transform:none;opacity:1}.paper:before{content:"";position:absolute;width:55px;height:18px;top:-8px;left:20px;background:#e4afa2aa;transform:rotate(-4deg)}
+.num{font:12px Kalam;color:var(--rose)}h2{font:32px Kalam;font-weight:400;margin:4px 0 16px}p,li{font-size:15px;line-height:1.8}li{margin:7px 0}.letter{grid-column:1/-1}.letter p{font:21px Kalam;line-height:1.75}.signature{text-align:right;font:21px Kalam;color:var(--rose)}
+.song{background:#3b2419;color:#f4dfca;display:flex;gap:20px;align-items:center}.song h2{color:#f4dfca}.cassette{width:92px;height:64px;background:#d79b9b;border:6px solid #28160f;border-radius:7px;position:relative;flex:none}.cassette:before,.cassette:after{content:"";position:absolute;width:15px;height:15px;border-radius:50%;background:#28160f;top:17px}.cassette:before{left:13px}.cassette:after{right:13px}.play{border:0;border-radius:22px;padding:11px 17px;background:#df9b9e;color:#301a14;font:14px Kalam;cursor:pointer}
+.cakewrap{text-align:center}.cake{font-size:85px;display:inline-block;cursor:pointer;animation:cakebob 2s infinite}.cake.lit{text-shadow:0 0 30px #ffd57b}.flame{display:inline-block;animation:flicker 1s infinite}
+@keyframes cakebob{50%{transform:translateY(-5px)}}
+.footer{text-align:center;background:#c69c77;padding:80px 20px;color:#3a2117}.footer h2{font:55px "Cormorant Garamond";margin:0}.footer .big{font:26px Kalam;color:#b66d72}.gift{font-size:90px;cursor:pointer;display:inline-block;transition:.5s}.gift:hover{transform:scale(1.08) rotate(-4deg)}#surprise{max-height:0;overflow:hidden;transition:1s;margin:auto;max-width:520px;font:22px Kalam;color:#9d5f65}.opened{max-height:200px!important;margin-top:20px!important}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.letter{grid-column:auto}.hero-card h1{font-size:55px}.section{padding:55px 15px}.letter p{font-size:18px}.nav{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<div id="loader"><div class="loaderbox"><div class="loaderheart">♡</div><div class="tiny">making something for my calestia...</div></div></div>
+
+<section id="intro">
+<div class="introcontent">
+<div class="pre">a little something from mommy...</div>
+<div class="introtitle">SOHAAA</div>
+<div class="introsub">my calestia · my baccha ♡</div>
+<button class="openbtn" onclick="openSite()">open your surprise →</button>
+</div>
+</section>
+
+<div id="site">
+<nav class="nav"><a href="#home">home</a><a href="#story">our story</a><a href="#memories">memories</a><a href="#love">things I love</a><a href="#letter">letter</a><a href="#song">our song</a><a href="#wish">make a wish</a></nav>
+
+<section class="hero" id="home">
+<div class="lights">✦ · ✦ · ✦ · ✦ · ✦</div>
+<img src="assets/soha-eyes.jpg" alt="Soha's eyes">
+<div class="hero-card"><div style="font:20px Kalam">wait... this is actually for you.</div><h1>SOHA</h1><div class="script">my baccha ♡</div><div class="tap">scroll slowly... I made this for you 🍂</div></div>
+</section>
+
+<section class="section">
+<div class="grid">
+<article class="paper" id="story"><div class="num">01 / OUR STORY</div><h2>how did we even get here?</h2><p>An online editing competition. Biker community vs BookTok community.</p><p>Two people who were basically strangers... and somehow that little competition became the beginning of two years of friendship.</p><p>Honestly? I'm very glad it did.</p></article>
+
+<article class="paper" id="memories"><div class="num">02 / LITTLE THINGS</div><h2>things I'll always remember</h2><ul><li>you patiently teaching me editing 😭</li><li>laughing over the most random jokes</li><li>sharing the same pain</li><li>and every ordinary moment spent with you.</li></ul><p style="font-family:Kalam;font-size:20px">I don't have one favourite memory. Somehow, every moment with you became one. ♡</p></article>
+
+<article class="paper" id="love"><div class="num">03 / ABOUT YOU</div><h2>things I love about my baccha</h2><ul><li>your eyes. SO MUCH.</li><li>the way you handle things with gentleness and calmness</li><li>your beautiful, melodious voice</li><li>your soft, sensible, cute little soul</li></ul></article>
+
+<article class="paper"><div class="num">04 / IF YOU WERE A SEASON</div><h2>you'd be autumn. 🍂</h2><p>Not loud. Not trying too hard.</p><p>Just warm, soft and quietly beautiful.</p><p>And somehow... you are summer to my winter heart.</p><p style="font:22px Kalam;color:#b66d72">my apricity. ♡</p></article>
+
+<article class="paper letter" id="letter"><div class="num">05 / FROM MOMMY</div><h2>a letter I really wanted you to read</h2><p>My dearest soha baby, I know you're very far away from me but my baccha I love you beyond any reasons And limits.</p><p>You bring light in my dark life. You are summer to my winter heart. My apricity just want to tell you that I love you so muchhh.</p><p>May you always be happy and healthy.</p><p style="font-size:25px">Mwahhhhh 🎀</p><div class="signature">— Mommy (Rahemin) ♡</div></article>
+
+<article class="paper song" id="song"><div class="cassette"></div><div><h2>our song ♡</h2><p>Barbaad — Saiyaara</p><button class="play" onclick="window.open('https://www.youtube.com/results?search_query=Barbaad+Saiyaara+official','_blank')">♫ play</button><p style="font-size:11px">tap to listen</p></div></article>
+
+<article class="paper cakewrap" id="wish"><div class="num">07 / BIRTHDAY WISH</div><h2>okay baccha... make a wish 🎂</h2><p>Tap the cake and blow out the candles in your imagination. ♡</p><div class="cake" onclick="wish()">🎂</div><p id="wishtext" style="font-family:Kalam;font-size:19px"></p></article>
+</div>
+</section>
+
+<footer class="footer">
+<div class="gift" onclick="gift()">🎁</div>
+<h2>Happy Birthday, Soha ♡</h2>
+<div class="big">my calestia · my baccha 🎀</div>
+<p>May your life always have soft mornings,<br>warm people and reasons to smile.</p>
+<div id="surprise">You are loved more than you probably realise.<br><br>Now go smile, you silly little baccha. 🥹🤎<br><br>— mommy</div>
+<p style="font:18px Kalam;margin-top:35px">made with too much love by Rahemin ♡</p>
+</footer>
+</div>
+
+<script>
+window.addEventListener('load',()=>setTimeout(()=>{document.getElementById('loader').style.opacity=0;document.getElementById('loader').style.visibility='hidden'},1100));
+function openSite(){document.getElementById('intro').style.display='none';document.getElementById('site').style.display='block';window.scrollTo(0,0);leaves(22)}
+function leaves(n=10){for(let i=0;i<n;i++)setTimeout(()=>{let x=document.createElement('span');x.className='leaf';x.textContent=['🍂','🍁','♡'][Math.floor(Math.random()*3)];x.style.left=Math.random()*100+'vw';x.style.setProperty('--x',(Math.random()*240-120)+'px');x.style.animationDuration=(5+Math.random()*6)+'s';x.style.opacity=.35+Math.random()*.5;document.body.appendChild(x);setTimeout(()=>x.remove(),12000)},i*280)}
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.paper').forEach(x=>obs.observe(x));
+function wish(){document.querySelector('.cake').classList.add('lit');document.getElementById('wishtext').textContent='I hope your wish finds you gently. You deserve good things, baccha. 🤎';leaves(18)}
+function gift(){document.getElementById('surprise').classList.toggle('opened');leaves(12)}
+</script>
+</body>
+</html>
